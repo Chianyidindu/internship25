@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block title %}Welcome - Task Manager{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <h1 class="display-4 fw-bold mb-4">
+                <i class="fas fa-tasks me-3"></i>Welcome to Task Manager
+            </h1>
+            <p class="lead mb-5">
+                Organize your life, boost your productivity, and never miss a deadline again. 
+                Our simple and intuitive task management system helps you stay on top of your goals.
+            </p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="{{ url_for('register') }}" class="btn btn-light btn-lg px-4">
+                    <i class="fas fa-user-plus me-2"></i>Get Started
+                </a>
+                <a href="{{ url_for('login') }}" class="btn btn-outline-light btn-lg px-4">
+                    <i class="fas fa-sign-in-alt me-2"></i>Login
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <i class="fas fa-user-shield fa-3x text-primary mb-3"></i>
+                <h5 class="card-title">Secure & Private</h5>
+                <p class="card-text">Your tasks are private and secure. Only you can see and manage your personal task list.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <i class="fas fa-mobile-alt fa-3x text-primary mb-3"></i>
+                <h5 class="card-title">Responsive Design</h5>
+                <p class="card-text">Access your tasks from anywhere - desktop, tablet, or mobile. Works perfectly on all devices.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <i class="fas fa-chart-line fa-3x text-primary mb-3"></i>
+                <h5 class="card-title">Track Progress</h5>
+                <p class="card-text">Mark tasks as complete, set due dates, and track your productivity over time.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
